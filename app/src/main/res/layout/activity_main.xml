@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/huskietercops"
+            android:adjustViewBounds="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/introduzca_su_edad"
+            android:textSize="20sp"
+            android:padding="10dp"
+            android:textColor="@color/red" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:hint="@string/escriba_su_edad_aqu"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:inputType="number"
+            android:id="@+id/your_age" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:padding="16dp"
+            android:textColor="@color/red"
+            android:gravity="center_horizontal"
+            android:id="@+id/result_text" />
+
+        <Button
+            android:layout_width="200sp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="16dp"
+            android:backgroundTint="@color/black"
+            android:padding="16dp"
+            android:text="@string/calcular"
+            android:textColor="@color/yellow"
+            android:textSize="20dp"
+            android:id="@+id/button" />
+
+
+    </LinearLayout>
+</layout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="introduzca_su_edad">Introduzca su edad</string>
+    <string name="escriba_su_edad_aqu">Escriba su edad aquí</string>
+    <string name="calcular">Calcular</string>
+    <string name="edad_perro">Si usted fuera perro tendría %d años</string>
+    <string name="app_name" translatable="false">EdadCanina</string>
+</resources>
