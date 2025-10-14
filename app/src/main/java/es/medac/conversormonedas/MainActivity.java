@@ -38,10 +38,11 @@ public class MainActivity extends AppCompatActivity {
 
     private void initializeData() {
         // Cambios tomando como referencia el euro
-        exchangeRates.put("EUR", 1.0);
-        exchangeRates.put("USD", 1.10);
-        exchangeRates.put("GBP", 0.85);
-        exchangeRates.put("JPY", 162.50);
+        exchangeRates.put("EUR", 1.0); // Euro
+        exchangeRates.put("USD", 1.10); // Dólar
+        exchangeRates.put("GBP", 0.85); // Libra
+        exchangeRates.put("JPY", 162.50); // Yen
+
 
         // Relaciona los códigos de cada divisa con su imagen estática
         currencyFlags.put("EUR", R.drawable.flag_eur);
