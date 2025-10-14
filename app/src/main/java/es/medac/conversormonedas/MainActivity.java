@@ -15,10 +15,10 @@ import es.medac.conversormonedas.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
 
-    private ActivityMainBinding binding;
-    private Map<String, Double> exchangeRates = new HashMap<>();
-    private Map<String, Integer> currencyFlags = new HashMap<>();
-    private Map<String, String> currencySymbols = new HashMap<>();
+    private ActivityMainBinding binding; // View binding para el layout
+    private Map<String, Double> exchangeRates = new HashMap<>(); // Mapa para las tasas de cambio.
+    private Map<String, Integer> currencyFlags = new HashMap<>(); // Mapa para las banderas de las divisas
+    private Map<String, String> currencySymbols = new HashMap<>(); // Mapa para los símbolos de las divisas
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -82,11 +82,11 @@ public class MainActivity extends AppCompatActivity {
         binding.fromCurrencySpinner.setOnItemSelectedListener(spinnerListener);
         binding.toCurrencySpinner.setOnItemSelectedListener(spinnerListener);
 
-        // Establece seleccion inicial (EUR a USD por defecto)
+        // Establece la seleccion inicial (EUR a USD por defecto)
         binding.fromCurrencySpinner.setSelection(0); // EUR
         binding.toCurrencySpinner.setSelection(1);   // USD
     }
-
+    // Actualiza las banderas según nuestra selección
     private void updateCurrencyImages() {
         String fromCurrency = binding.fromCurrencySpinner.getSelectedItem().toString();
         String toCurrency = binding.toCurrencySpinner.getSelectedItem().toString();
@@ -95,6 +95,7 @@ public class MainActivity extends AppCompatActivity {
         binding.toCurrencyImage.setImageResource(currencyFlags.get(toCurrency));
     }
 
+    // Convierte las cantidades
     private void convertCurrency() {
         String amountString = binding.amountEditText.getText().toString();
 
@@ -108,10 +109,10 @@ public class MainActivity extends AppCompatActivity {
             String fromCurrency = binding.fromCurrencySpinner.getSelectedItem().toString();
             String toCurrency = binding.toCurrencySpinner.getSelectedItem().toString();
 
-            // Convertir la cantidad original a Euros primero (nuestra base)
+            // Convertir la cantidad a Euros
             double amountInEuros = amountToConvert / exchangeRates.get(fromCurrency);
 
-            // Ahora, convertir de Euros a la divisa de destino
+            // Convertir de Euros a la divisa que seleccionemos
             double convertedAmount = amountInEuros * exchangeRates.get(toCurrency);
 
             String resultSymbol = currencySymbols.get(toCurrency);
