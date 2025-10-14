@@ -4,7 +4,7 @@
     "type": "MERGED_MANIFESTS",
     "kind": "Directory"
   },
-  "applicationId": "es.medac.miedadcanina",
+  "applicationId": "es.medac.conversormonedas",
   "variantName": "debug",
   "elements": [
     {

@@ -1,6 +1,6 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-3    package="es.medac.miedadcanina"
+3    package="es.medac.conversormonedas"
 4    android:versionCode="1"
 5    android:versionName="1.0" >
 6
@@ -10,12 +10,12 @@
 10
 11    <permission
 11-->[androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
-12        android:name="es.medac.miedadcanina.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12        android:name="es.medac.conversormonedas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 12-->[androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
 13        android:protectionLevel="signature" />
 13-->[androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
 14
-15    <uses-permission android:name="es.medac.miedadcanina.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15    <uses-permission android:name="es.medac.conversormonedas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 15-->[androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
 15-->[androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
 16
@@ -44,7 +44,7 @@
 29-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-50
 30        <activity
 30-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:14:9-22:20
-31            android:name="es.medac.miedadcanina.MainActivity"
+31            android:name="es.medac.conversormonedas.MainActivity"
 31-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:15:13-41
 32            android:exported="true" >
 32-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:16:13-36
@@ -64,7 +64,7 @@
 40-->[androidx.emoji2:emoji2:1.3.0] C:\Users\angel\.gradle\caches\8.13\transforms\e00a0eeebf47d0da2191800354b29c90\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
 41            android:name="androidx.startup.InitializationProvider"
 41-->[androidx.emoji2:emoji2:1.3.0] C:\Users\angel\.gradle\caches\8.13\transforms\e00a0eeebf47d0da2191800354b29c90\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-42            android:authorities="es.medac.miedadcanina.androidx-startup"
+42            android:authorities="es.medac.conversormonedas.androidx-startup"
 42-->[androidx.emoji2:emoji2:1.3.0] C:\Users\angel\.gradle\caches\8.13\transforms\e00a0eeebf47d0da2191800354b29c90\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
 43            android:exported="false" >
 43-->[androidx.emoji2:emoji2:1.3.0] C:\Users\angel\.gradle\caches\8.13\transforms\e00a0eeebf47d0da2191800354b29c90\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37

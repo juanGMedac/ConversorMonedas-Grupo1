@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "es.medac.miedadcanina.app-mergeDebugResources-34:/values-en/values-en.xml",
+            "outputFile": "es.medac.conversormonedas.app-mergeDebugResources-34:/values-en/values-en.xml",
             "map": [
                 {
                     "source": "C:\\Users\\angel\\AndroidStudioProjects\\ConversorMonedas\\app\\src\\main\\res\\values-en\\strings.xml",

@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'es.medac.miedadcanina'
+    namespace 'es.medac.conversormonedas'
     compileSdk 36
 
     defaultConfig {
-        applicationId "es.medac.miedadcanina"
+        applicationId "es.medac.conversormonedas"
         minSdk 24
         targetSdk 36
         versionCode 1
@@ -28,6 +28,7 @@ android {
     }
     buildFeatures {
         dataBinding true
+        viewBinding true
     }
 }
 

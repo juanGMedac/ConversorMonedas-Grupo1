@@ -95,7 +95,7 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\angel\.gradle\cach
 		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-50
 	android:dataExtractionRules
 		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:7:9-65
-activity#es.medac.miedadcanina.MainActivity
+activity#es.medac.conversormonedas.MainActivity
 ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:14:9-22:20
 	android:exported
 		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:16:13-36
@@ -237,7 +237,7 @@ ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transf
 		ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
-permission#es.medac.miedadcanina.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#es.medac.conversormonedas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
@@ -247,7 +247,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
-uses-permission#es.medac.miedadcanina.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#es.medac.conversormonedas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94

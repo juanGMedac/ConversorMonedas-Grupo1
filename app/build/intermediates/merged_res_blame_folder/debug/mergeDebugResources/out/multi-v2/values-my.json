@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "es.medac.miedadcanina.app-mergeDebugResources-34:/values-my/values-my.xml",
+            "outputFile": "es.medac.conversormonedas.app-mergeDebugResources-34:/values-my/values-my.xml",
             "map": [
                 {
                     "source": "C:\\Users\\angel\\.gradle\\caches\\8.13\\transforms\\b363592e9e6c772f1f2f2c4926dc753c\\transformed\\core-1.13.0\\res\\values-my\\values-my.xml",

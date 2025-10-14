@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "es.medac.miedadcanina.app-mergeDebugResources-34:/values-zu/values-zu.xml",
+            "outputFile": "es.medac.conversormonedas.app-mergeDebugResources-34:/values-zu/values-zu.xml",
             "map": [
                 {
                     "source": "C:\\Users\\angel\\.gradle\\caches\\8.13\\transforms\\fc6bc1cac3610a8d120680fa9ae5aef6\\transformed\\appcompat-1.7.1\\res\\values-zu\\values-zu.xml",
