@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "es.medac.miedadcanina.app-mergeDebugResources-34:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\angel\\AndroidStudioProjects\\ConversorMonedas\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "4,5,3,2",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "189,237,121,57",
+                        "endColumns": "46,81,66,62",
+                        "endOffsets": "231,314,183,115"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,102,184,251",
+                        "endColumns": "46,81,66,62",
+                        "endOffsets": "97,179,246,309"
+                    }
+                }
+            ]
+        }
+    ]
+}

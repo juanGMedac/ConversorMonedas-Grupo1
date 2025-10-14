@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color red
+color white
+color yellow
+drawable huskietercops
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id button
+id main
+id result_text
+id your_age
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string calcular
+string edad_perro
+string escriba_su_edad_aqu
+string introduzca_su_edad
+style Base.Theme.MiEdadCanina
+style Theme.MiEdadCanina
+xml backup_rules
+xml data_extraction_rules

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="red">#FF523B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="yellow">#FFEB3B</color>
+    <string name="app_name" translatable="false">EdadCanina</string>
+    <string name="calcular">Calcular</string>
+    <string name="edad_perro">Si usted fuera perro tendría %d años</string>
+    <string name="escriba_su_edad_aqu">Escriba su edad aquí</string>
+    <string name="introduzca_su_edad">Introduzca su edad</string>
+    <style name="Base.Theme.MiEdadCanina" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.MiEdadCanina" parent="Base.Theme.MiEdadCanina"/>
+</resources>
