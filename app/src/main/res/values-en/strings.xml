@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="introduzca_su_edad">Insert your age</string>
-    <string name="escriba_su_edad_aqu">Type your age here</string>
-    <string name="calcular">Calculate</string>
-    <string name="edad_perro">If you were a dog you will be %d years old</string>
+    <string name="app_name">Currency converter</string>
+    <string name="introduce_una_cantidad">Insert ammount</string>
+    <string name="error_numero_invalido">Please, insert a valid ammount</string>
+    <string name="cantidad_a_convertir">Ammount to convert</string>
+    <string name="convertir">Convert</string>
+    <string name="de">From:</string>
+    <string name="a">To:</string>
+
 </resources>

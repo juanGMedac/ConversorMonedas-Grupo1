@@ -6,18 +6,40 @@
                 {
                     "source": "C:\\Users\\angel\\AndroidStudioProjects\\ConversorMonedas\\app\\src\\main\\res\\values-en\\strings.xml",
                     "from": {
-                        "startLines": "4,5,3,2",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "189,237,121,57",
-                        "endColumns": "46,81,66,62",
-                        "endOffsets": "231,314,183,115"
+                        "startLines": "8,-1,-1,-1,7,-1,-1",
+                        "startColumns": "4,-1,-1,-1,4,-1,-1",
+                        "startOffsets": "417,-1,-1,-1,379,-1,-1",
+                        "endColumns": "33,-1,-1,-1,36,-1,-1",
+                        "endOffsets": "446,-1,-1,-1,411,-1,-1"
                     },
                     "to": {
-                        "startLines": "2,3,4,5",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "55,102,184,251",
-                        "endColumns": "46,81,66,62",
-                        "endOffsets": "97,179,246,309"
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,89,145,213,259,296,377",
+                        "endColumns": "33,55,67,45,36,80,65",
+                        "endOffsets": "84,140,208,254,291,372,438"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-mergeDebugResources-34:\\values-en\\values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\angel\\AndroidStudioProjects\\ConversorMonedas\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "2,5,6,4,3",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "57,263,332,181,114",
+                        "endColumns": "55,67,45,80,65",
+                        "endOffsets": "108,326,373,257,175"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,111,179,225,306",
+                        "endColumns": "55,67,45,80,65",
+                        "endOffsets": "106,174,220,301,367"
                     }
                 }
             ]

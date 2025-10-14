@@ -40,8 +40,8 @@
 27        android:supportsRtl="true"
 27-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:12:9-35
 28        android:testOnly="true"
-29        android:theme="@style/Theme.MiEdadCanina" >
-29-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-50
+29        android:theme="@style/Theme.conversormonedas" >
+29-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-54
 30        <activity
 30-->C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:14:9-22:20
 31            android:name="es.medac.conversormonedas.MainActivity"

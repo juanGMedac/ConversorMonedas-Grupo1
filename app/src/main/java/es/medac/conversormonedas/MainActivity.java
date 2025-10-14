@@ -1,39 +1,126 @@
 package es.medac.conversormonedas;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.ArrayAdapter;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+
+import java.util.HashMap;
+import java.util.Map;
 
 import es.medac.conversormonedas.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
 
+    private ActivityMainBinding binding;
+    private Map<String, Double> exchangeRates = new HashMap<>();
+    private Map<String, Integer> currencyFlags = new HashMap<>();
+    private Map<String, String> currencySymbols = new HashMap<>();
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
-        ActivityMainBinding binding = ActivityMainBinding.inflate(getLayoutInflater());
+        binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
-        //Lógica de App
+        // nicializar los datos (tasas, banderas, símbolos)
+        initializeData();
 
+        // Configurar los selectores (menús desplegables)
+        setupSpinners();
 
-        //Creamos el listener para el botón
-        binding.button.setOnClickListener(view -> {
-        String ageString = binding.yourAge.getText().toString();
-        if (!ageString.isEmpty()) {
-            int age = Integer.parseInt(ageString);
-            int dogAge = age * 7;
-            binding.resultText.setText(getString(R.string.edad_perro, dogAge));
-        } else {
-            binding.resultText.setText(R.string.introduzca_su_edad);
-            Toast.makeText(this, getString(R.string.introduzca_su_edad),
-                    Toast.LENGTH_LONG).show();
+        // Configurar el listener del botón
+        binding.button.setOnClickListener(view -> convertCurrency());
+    }
+
+    private void initializeData() {
+        // Cambios tomando como referencia el euro
+        exchangeRates.put("EUR", 1.0);
+        exchangeRates.put("USD", 1.10);
+        exchangeRates.put("GBP", 0.85);
+        exchangeRates.put("JPY", 162.50);
+
+        // Relaciona los códigos de cada divisa con su imagen estática
+        currencyFlags.put("EUR", R.drawable.flag_eur);
+        currencyFlags.put("USD", R.drawable.flag_usd);
+        currencyFlags.put("GBP", R.drawable.flag_gbp);
+        currencyFlags.put("JPY", R.drawable.flag_jpy);
+
+        // Símbolos para las divisas
+        currencySymbols.put("EUR", "€");
+        currencySymbols.put("USD", "$");
+        currencySymbols.put("GBP", "£");
+        currencySymbols.put("JPY", "¥");
+    }
+
+    private void setupSpinners() {
+        // Crea un adapter con los elementos para las divisas y un layout para el selector
+        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this,
+                R.array.currencies, android.R.layout.simple_spinner_item);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+
+        // Aplica el adapter a los selectores
+        binding.fromCurrencySpinner.setAdapter(adapter);
+        binding.toCurrencySpinner.setAdapter(adapter);
+
+        // Listeners para cambiar las banderas al seleccionar una divisa
+        AdapterView.OnItemSelectedListener spinnerListener = new AdapterView.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
+                updateCurrencyImages();
+            }
+
+            @Override
+            public void onNothingSelected(AdapterView<?> parent) {
+            }
+        };
+
+        // Asigna los listeners a los selectores
+        binding.fromCurrencySpinner.setOnItemSelectedListener(spinnerListener);
+        binding.toCurrencySpinner.setOnItemSelectedListener(spinnerListener);
+
+        // Establece seleccion inicial (EUR a USD por defecto)
+        binding.fromCurrencySpinner.setSelection(0); // EUR
+        binding.toCurrencySpinner.setSelection(1);   // USD
+    }
+
+    private void updateCurrencyImages() {
+        String fromCurrency = binding.fromCurrencySpinner.getSelectedItem().toString();
+        String toCurrency = binding.toCurrencySpinner.getSelectedItem().toString();
+
+        binding.fromCurrencyImage.setImageResource(currencyFlags.get(fromCurrency));
+        binding.toCurrencyImage.setImageResource(currencyFlags.get(toCurrency));
+    }
+
+    private void convertCurrency() {
+        String amountString = binding.amountEditText.getText().toString();
+
+        if (amountString.isEmpty()) {
+            Toast.makeText(this, R.string.introduce_una_cantidad, Toast.LENGTH_SHORT).show();
+            return;
         }
 
+        try {
+            double amountToConvert = Double.parseDouble(amountString);
+            String fromCurrency = binding.fromCurrencySpinner.getSelectedItem().toString();
+            String toCurrency = binding.toCurrencySpinner.getSelectedItem().toString();
 
-        });
+            // Convertir la cantidad original a Euros primero (nuestra base)
+            double amountInEuros = amountToConvert / exchangeRates.get(fromCurrency);
+
+            // Ahora, convertir de Euros a la divisa de destino
+            double convertedAmount = amountInEuros * exchangeRates.get(toCurrency);
+
+            String resultSymbol = currencySymbols.get(toCurrency);
+
+            // Mostrar el resultado formateado
+            binding.resultText.setText(getString(R.string.resultado_formateado, convertedAmount, resultSymbol));
+
+        } catch (NumberFormatException e) {
+            Toast.makeText(this, R.string.error_numero_invalido, Toast.LENGTH_SHORT).show();
+        }
     }
 }
-//TestRepositorio

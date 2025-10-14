@@ -1,5 +1,9 @@
 [
     {
+        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-mergeDebugResources-35:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\layout\\activity_main.xml"
+    },
+    {
         "merged": "es.medac.conversormonedas.app-mergeDebugResources-35:/layout/activity_main.xml",
         "source": "es.medac.conversormonedas.app-main-38:/layout/activity_main.xml"
     }

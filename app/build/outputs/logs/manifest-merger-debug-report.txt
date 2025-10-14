@@ -6,6 +6,7 @@ INJECTED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main
 INJECTED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:2:1-25:12
 MERGED from [androidx.databinding:databinding-adapters:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\76043c812193f652d62f707728d38027\transformed\databinding-adapters-8.13.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.databinding:databinding-runtime:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b7dc2833004c3f3bedff2afb4706680d\transformed\databinding-runtime-8.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\03a5c1027ebc294127f71e6c50edebf6\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\angel\.gradle\caches\8.13\transforms\2faef7a5998a4be577e6da8b8f309e95\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\angel\.gradle\caches\8.13\transforms\997b174dd9a459cdfd1ff7822b6f4b74\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
@@ -35,14 +36,13 @@ MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\angel\.gradl
 MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\0e884cc334fd4d21aa42b9ce2bb510dd\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.customview:customview:1.1.0] C:\Users\angel\.gradle\caches\8.13\transforms\cd8ec7877eb0a20fe64d55c438a69999\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\1c4301c98ce95616e736a30a27a27e65\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\2ab2b969dd79a218e9b53fabbd3f3040\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\angel\.gradle\caches\8.13\transforms\9636b4554354c9a481190ab64faee742\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\f532e2d173b85f6329b0a8837134e914\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\ad42984b63665ba3ba63a90dbff05e7f\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\9c015045499cd6a2140016a2c5a50747\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\angel\.gradle\caches\8.13\transforms\932a1c39c499096413b5b9c1a9d3fec6\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\0f5bb2727673f97ec29d2c8e9a37cb64\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\angel\.gradle\caches\8.13\transforms\8cc9a829583330d45e552da1bf73d619\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
@@ -69,12 +69,12 @@ MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\angel\.gradle\
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\angel\.gradle\caches\8.13\transforms\4860e7b772a3f23acac7ef9bb0260426\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
 MERGED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\angel\.gradle\caches\8.13\transforms\9636b4554354c9a481190ab64faee742\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\angel\.gradle\caches\8.13\transforms\9636b4554354c9a481190ab64faee742\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\f532e2d173b85f6329b0a8837134e914\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\f532e2d173b85f6329b0a8837134e914\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
 		INJECTED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
@@ -92,7 +92,7 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\angel\.gradle\cach
 	android:allowBackup
 		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:6:9-35
 	android:theme
-		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-50
+		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:13:9-54
 	android:dataExtractionRules
 		ADDED from C:\Users\angel\AndroidStudioProjects\ConversorMonedas\app\src\main\AndroidManifest.xml:7:9-65
 activity#es.medac.conversormonedas.MainActivity
@@ -119,6 +119,8 @@ MERGED from [androidx.databinding:databinding-adapters:8.13.0] C:\Users\angel\.g
 MERGED from [androidx.databinding:databinding-adapters:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\76043c812193f652d62f707728d38027\transformed\databinding-adapters-8.13.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.databinding:databinding-runtime:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b7dc2833004c3f3bedff2afb4706680d\transformed\databinding-runtime-8.13.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.databinding:databinding-runtime:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b7dc2833004c3f3bedff2afb4706680d\transformed\databinding-runtime-8.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\03a5c1027ebc294127f71e6c50edebf6\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\03a5c1027ebc294127f71e6c50edebf6\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\angel\.gradle\caches\8.13\transforms\2faef7a5998a4be577e6da8b8f309e95\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
@@ -177,10 +179,6 @@ MERGED from [androidx.customview:customview:1.1.0] C:\Users\angel\.gradle\caches
 MERGED from [androidx.customview:customview:1.1.0] C:\Users\angel\.gradle\caches\8.13\transforms\cd8ec7877eb0a20fe64d55c438a69999\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core:1.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\b363592e9e6c772f1f2f2c4926dc753c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:5:5-44
-MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\angel\.gradle\caches\8.13\transforms\0cbd99a76b5397bff7525974060e9d39\transformed\viewbinding-8.13.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\1c4301c98ce95616e736a30a27a27e65\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\1c4301c98ce95616e736a30a27a27e65\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\2ab2b969dd79a218e9b53fabbd3f3040\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
@@ -193,6 +191,8 @@ MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\angel\.gradle\caches\8.13\
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\ad42984b63665ba3ba63a90dbff05e7f\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\9c015045499cd6a2140016a2c5a50747\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\9c015045499cd6a2140016a2c5a50747\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\angel\.gradle\caches\8.13\transforms\ba25756a077ae611fbc492e2542d83ec\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\angel\.gradle\caches\8.13\transforms\932a1c39c499096413b5b9c1a9d3fec6\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\angel\.gradle\caches\8.13\transforms\932a1c39c499096413b5b9c1a9d3fec6\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\angel\.gradle\caches\8.13\transforms\0f5bb2727673f97ec29d2c8e9a37cb64\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
