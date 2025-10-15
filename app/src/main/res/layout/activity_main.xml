@@ -7,35 +7,85 @@
     android:padding="16dp"
     tools:context=".MainActivity">
 
-    <!-- Campo para introducir la cantidad a convertir -->
+    <!-- Logo de la App -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="131dp"
+        tools:layout_editor_absoluteY="28dp" />
 
-    <!-- Sección para la divisa de ORIGEN -->
+    <!-- Campo para introducir la cantidad a convertir -->
     <EditText
         android:id="@+id/amount_edit_text"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="104dp"
+        android:layout_marginTop="184dp"
         android:hint="@string/cantidad_a_convertir"
         android:inputType="numberDecimal"
         android:minHeight="48dp"
         android:textAlignment="center"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- Sección para la divisa de DESTINO -->
+    <TextView
+        android:id="@+id/to_currency_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/a"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/from_currency_spinner" />
+
+    <!-- Sección para la divisa a convertir -->
     <Spinner
         android:id="@+id/from_currency_spinner"
         android:layout_width="0dp"
         android:layout_height="48dp"
         android:layout_marginStart="16dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="4dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toEndOf="@id/from_currency_image"
         app:layout_constraintTop_toBottomOf="@id/from_currency_label" />
+
+    <!-- Sección para la divisa final -->
+    <Spinner
+        android:id="@+id/to_currency_spinner"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@id/to_currency_image"
+        app:layout_constraintTop_toBottomOf="@id/to_currency_label" />
+
+    <TextView
+        android:id="@+id/from_currency_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="52dp"
+        android:text="@string/de"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/amount_edit_text" />
+
+    <!--Cantidad convertida-->
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button"
+        tools:text="110.00 $" />
 
     <ImageView
         android:id="@+id/from_currency_image"
@@ -45,28 +95,20 @@
         app:layout_constraintBottom_toBottomOf="@id/from_currency_spinner"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/from_currency_spinner"
-        app:layout_constraintVertical_bias="0.0"
+        app:layout_constraintVertical_bias="0.25"
         tools:src="@drawable/flag_eur" />
 
-    <TextView
-        android:id="@+id/from_currency_label"
+    <Button
+        android:id="@+id/button"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="48dp"
-        android:text="@string/de"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/amount_edit_text" />
-
-    <Spinner
-        android:id="@+id/to_currency_spinner"
-        android:layout_width="0dp"
-        android:layout_height="48dp"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="36dp"
+        android:text="@string/convertir"
+        android:textColor="@color/white"
+        android:textSize="18sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
-        app:layout_constraintStart_toEndOf="@id/to_currency_image"
-        app:layout_constraintTop_toBottomOf="@id/to_currency_label" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/to_currency_spinner" />
 
     <ImageView
         android:id="@+id/to_currency_image"
@@ -76,45 +118,12 @@
         app:layout_constraintBottom_toBottomOf="@id/to_currency_spinner"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/to_currency_spinner"
-        app:layout_constraintVertical_bias="0.0"
+        app:layout_constraintVertical_bias="0.875"
         tools:src="@drawable/flag_usd" />
 
-    <Button
-        android:id="@+id/button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
-        android:textSize="18sp"
-        android:text="@string/convertir"
-        android:textColor="@color/white"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/to_currency_spinner" />
 
-    <TextView
-        android:id="@+id/resultText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="28dp"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.507"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/button"
-        tools:text="110.00 $" />
 
-    <TextView
-        android:id="@+id/to_currency_label"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/a"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/from_currency_spinner" />
 
-    <!-- Botón de conversión -->
 
-    <!-- Resultado de la conversión -->
 
 </androidx.constraintlayout.widget.ConstraintLayout>
