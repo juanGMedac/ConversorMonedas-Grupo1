@@ -12,6 +12,7 @@ drawable flag_usd
 drawable huskietercops
 drawable ic_launcher_background
 drawable ic_launcher_foreground
+drawable logo4
 id amount_edit_text
 id button
 id from_currency_image

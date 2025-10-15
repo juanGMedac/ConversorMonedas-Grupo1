@@ -3583,6 +3583,7 @@ int drawable ic_mtrl_chip_checked_black 0x7f08009f
 int drawable ic_mtrl_chip_checked_circle 0x7f0800a0
 int drawable ic_mtrl_chip_close_circle 0x7f0800a1
 int drawable ic_search_black_24 0x7f0800a2
+int drawable logo4 0x7f0800ef
 int drawable m3_avd_hide_password 0x7f0800a3
 int drawable m3_avd_show_password 0x7f0800a4
 int drawable m3_bottom_sheet_drag_handle 0x7f0800a5
