@@ -1,98 +1,94 @@
 [
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\xml\\backup_rules.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_huskietercops.jpg.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/huskietercops.jpg"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\ic_launcher_background.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_flag_jpy.png.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\flag_jpy.png"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-mdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_flag_eur.png.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\flag_eur.png"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_logo4.png.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\logo4.png"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xhdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xxhdpi\\ic_launcher.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xxxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-mdpi\\ic_launcher_round.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_logo4.png.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/logo4.png"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-hdpi\\ic_launcher.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\layout\\activity_main.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-hdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\xml\\data_extraction_rules.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-hdpi\\ic_launcher_round.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-mdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_huskietercops.jpg.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\huskietercops.jpg"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_flag_eur.png.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/flag_eur.png"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_flag_gbp.png.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\flag_gbp.png"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-xxxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xxhdpi\\ic_launcher_round.webp"
-    },
-    {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xhdpi\\ic_launcher_round.webp"
-    },
-    {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\ic_launcher_foreground.xml"
-    },
-    {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xhdpi\\ic_launcher.webp"
-    },
-    {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-xxxhdpi\\ic_launcher.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_flag_gbp.png.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/flag_gbp.png"
     },
     {
         "merged": "es.medac.conversormonedas.app-debug-36:/layout_activity_main.xml.flat",
         "source": "es.medac.conversormonedas.app-main-38:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\drawable_flag_usd.png.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\drawable\\flag_usd.png"
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_flag_jpy.png.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/flag_jpy.png"
     },
     {
-        "merged": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-debug-36:\\mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\angel\\.gradle\\daemon\\8.13\\es.medac.conversormonedas.app-main-38:\\mipmap-mdpi\\ic_launcher.webp"
+        "merged": "es.medac.conversormonedas.app-debug-36:/drawable_flag_usd.png.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/drawable/flag_usd.png"
+    },
+    {
+        "merged": "es.medac.conversormonedas.app-debug-36:/xml_data_extraction_rules.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "es.medac.conversormonedas.app-debug-36:/xml_backup_rules.xml.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "es.medac.conversormonedas.app-debug-36:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "es.medac.conversormonedas.app-main-38:/mipmap-hdpi/ic_launcher_round.webp"
     }
 ]
